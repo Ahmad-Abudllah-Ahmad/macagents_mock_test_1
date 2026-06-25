@@ -24,3 +24,5 @@ results/memtest_*
 results/cputest_*
 results/enhanced_quick_*
 
+config.bat
+node_modules
